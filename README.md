@@ -38,7 +38,7 @@ The following photographs show **actual USGS field water-quality monitoring acti
 
 ### 1. Field water-quality sampling
 
-![USGS field water sampling at a stream](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/Aluminum_web_0.jpg)
+![USGS field water sampling at a stream](assets/real_world/usgs_water_quality_sampling.jpg)
 
 *USGS field personnel collecting water-quality measurements in a stream. Photograph credited by USGS to D. Armstrong. [View the USGS image record](https://www.usgs.gov/media/images/collecting-a-water-quality-sample).*
 
